@@ -1,0 +1,15 @@
+<html>
+<body>
+<!--StartFragment-->
+
+Características | Java | Python
+-- | -- | --
+Clases | La sintaxis para crear una clase es similar en ambos lenguajes. El nombre de la clase comienza en mayúscula , los atributos requieren una definición explícita del tipo de datos y los métodos necesitan tener una definición de retorno o tipo de datos. | El nombre de la clase comienza en mayúscula, los atributos NO requieren una definición explícita del tipo de datos y los métodos NO necesitan tener una definición de retorno o tipo de datos.
+Atributos | En Java, los atributos se definen al momento de definir la clase con el uso de la palabra clave "private" para indicar que solo se puede acceder a ellos dentro de la propia clase. Los atributos se pueden acceder y modificar a través de las instancias de la clase, utilizando la notación de punto "(objeto.atributo)". | En Python los atributos no tienen tipos estáticos, es decir, no es necesario definir el tipo de un atributo al momento de su creación, los atributos se pueden definir directamente dentro de la clase sin la necesidad de especificar un nivel de acceso como "public" o "private". Por defecto, todos los atributos en Python son públicos.
+Métodos | En Java, los métodos se definen utilizando la palabra clave "public" o "private", los métodos deben especificar el tipo de dato de su valor de retorno. También es necesario especificar el tipo de dato para los parámetros del método. | En Python, los métodos no requieren especificar el tipo de dato de su valor de retorno ni de los parámetros. Además, el primer parámetro de un método siempre es "self", que se refiere al objeto que llama al método.
+Objetos | Los objetos se crean colocando el nombre de nuestra clase, seguido del nombre de nuestro objeto para después utilizar la palabra clave "new" seguida del nombre de la clase y los parámetros entre paréntesis. En Java, los objetos deben ser creados dentro de una clase "main" | En Python, los objetos se crean utilizando el nombre del objeto seguido del nombre de la clase y entre paréntesis los atributos de nuestro objeto. En Python al no existir la clase "main" los objetos pueden ser creados dentro o fuera de una clase
+Constructores | En Java, el constructor tiene el mismo nombre que la clase y no tiene tipo de retorno. Se colocan entre paréntesis los atributos del objeto definiendo el tipo de dato de estos, el constructor asigna estos valores a los atributos correspondientes del objeto utilizando la palabra clave "this". | Los constructores se definen como métodos con el nombre "init" y toman "self" como primer parámetro, seguido de los parámetros que se quieren pasar al objeto, el constructor asigna estos valores a los atributos correspondientes del objeto utilizando el objeto "self".
+
+<!--EndFragment-->
+</body>
+</html>

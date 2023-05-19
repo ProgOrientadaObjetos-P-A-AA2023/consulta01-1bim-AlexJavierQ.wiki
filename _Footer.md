@@ -1,1 +1,0 @@
-Carrera De Computación - Segundo Ciclo
